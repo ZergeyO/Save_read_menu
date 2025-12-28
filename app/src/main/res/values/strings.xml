@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Save_and_read</string>
+    <string name="add_btn">Добавить</string>
+    <string name="menu_btn_text">Файл</string>
+    <string name="input_text">Введите текст</string>
+    <string name="delete_btn">✕</string>
+    <string name="menu_save_text">Сохранить список</string>
+    <string name="menu_load_text">Загрузить список</string>
+</resources>
